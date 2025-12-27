@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Premium Music Player</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* Player Card */
+.player {
+    width: 340px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    border-radius: 25px;
+    padding: 20px;
+    color: #fff;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+}
+
+/* Album Image */
+.album {
+    position: relative;
+}
+
+.album img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.album::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 20px;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+}
+
+/* Song Info */
+.song-info {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.song-info h2 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.song-info p {
+    font-size: 14px;
+    color: #ddd;
+}
+
+/* Progress Bar */
+.progress-container {
+    width: 100%;
+    height: 6px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.progress {
+    width: 55%;
+    height: 100%;
+    background: linear-gradient(90deg, #1db954, #1ed760);
+    border-radius: 10px;
+}
+
+/* Time */
+.time {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #ccc;
+}
+
+/* Controls */
+.controls {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.controls button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.controls button:hover {
+    transform: scale(1.2);
+}
+
+/* Play Button */
+.play {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #1db954, #1ed760);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #000;
+    font-size: 26px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+</style>
+</head>
+
+<body>
+
+<div class="player">
+    <div class="album">
+        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4" alt="Album Art">
+    </div>
+
+    <div class="song-info">
+        <h2>Blinding Lights</h2>
+        <p>The Weeknd</p>
+    </div>
+
+    <div class="progress-container">
+        <div class="progress"></div>
+    </div>
+
+    <div class="time">
+        <span>1:42</span>
+        <span>3:20</span>
+    </div>
+
+    <div class="controls">
+        <button>⏮</button>
+        <div class="play">▶</div>
+        <button>⏭</button>
+    </div>
+</div>
+
+</body>
+</html>
